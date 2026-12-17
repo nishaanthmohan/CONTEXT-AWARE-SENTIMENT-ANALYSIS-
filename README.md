@@ -8,7 +8,7 @@
 
 An end-to-end Deep Learning capstone project that fine-tunes Hugging Face **DistilBERT** (`distilbert-base-uncased`) on a real 3-class Twitter Sentiment dataset (`162,980` raw records → `160,600` cleaned records) and deploys it inside an interactive **Streamlit + Plotly** creator analytics dashboard (**LiveStream Audience Sentiment Analytics**) supporting both **YouTube Live Chat API** and **Simulated Live-Stream** modes, local **HTTPS/TLS**, and cloud deployment.
 
----
+-------
 
 ## 1. Project Introduction
 
@@ -20,7 +20,7 @@ This project implements a complete machine learning and analytics pipeline—not
 - Achieves **97.91% Accuracy** and **0.9770 Macro F1-Score** on the held-out `16,060`-sample test set.
 - Serves cached real-time predictions with confidence scores and timestamps into a hardened **Streamlit + Plotly** creator dashboard backed by SQLite storage.
 
----
+-------
 
 ## 2. Problem Statement
 
