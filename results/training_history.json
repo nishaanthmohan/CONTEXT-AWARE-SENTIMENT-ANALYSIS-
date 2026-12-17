@@ -1,0 +1,30 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "device": "cuda",
+  "use_amp": true,
+  "max_length": 128,
+  "batch_size": 16,
+  "epochs": 2,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "train_samples": 128480,
+  "val_samples": 16060,
+  "best_val_macro_f1": 0.97667,
+  "elapsed_seconds": 1276.76,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.29479,
+      "val_loss": 0.13614,
+      "val_accuracy": 0.96445,
+      "val_macro_f1": 0.96091
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.08908,
+      "val_loss": 0.08916,
+      "val_accuracy": 0.97883,
+      "val_macro_f1": 0.97667
+    }
+  ]
+}

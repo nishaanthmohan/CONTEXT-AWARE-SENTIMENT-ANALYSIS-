@@ -1,0 +1,15 @@
+.git/
+.gitignore
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.streamlit/secrets.toml
+certs/
+dataset/
+notebooks/
+tests/
+results/*.db
+results/test_predictions.csv
+*.zip

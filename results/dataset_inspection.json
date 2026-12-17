@@ -1,0 +1,59 @@
+{
+  "dataset_path": "dataset/Twitter_Data.csv",
+  "raw_shape": [
+    162980,
+    2
+  ],
+  "columns": [
+    "clean_text",
+    "category"
+  ],
+  "text_column": "clean_text",
+  "label_column": "category",
+  "missing_values": {
+    "clean_text": 4,
+    "category": 7
+  },
+  "raw_duplicate_rows": 1,
+  "raw_label_distribution": {
+    "1.0": 72250,
+    "0.0": 55213,
+    "-1.0": 35510,
+    "NaN": 7
+  },
+  "dropped_missing_rows": 11,
+  "dropped_empty_text_rows": 1,
+  "dropped_duplicate_rows": 2368,
+  "dropped_conflicting_text_rows": 0,
+  "cleaned_shape": [
+    160600,
+    3
+  ],
+  "cleaned_label_distribution": {
+    "Negative": 35082,
+    "Neutral": 54195,
+    "Positive": 71323
+  },
+  "split_sizes": {
+    "train": 128480,
+    "val": 16060,
+    "test": 16060
+  },
+  "split_distributions": {
+    "train": {
+      "Negative": 28066,
+      "Neutral": 43356,
+      "Positive": 57058
+    },
+    "val": {
+      "Negative": 3508,
+      "Neutral": 5419,
+      "Positive": 7133
+    },
+    "test": {
+      "Negative": 3508,
+      "Neutral": 5420,
+      "Positive": 7132
+    }
+  }
+}

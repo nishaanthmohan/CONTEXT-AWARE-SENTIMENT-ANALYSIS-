@@ -1,0 +1,63 @@
+# Secrets, environment configs, API keys, & TLS private keys/certs
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*secret*.json
+*credentials*.json
+client_secret*.json
+service_account*.json
+certs/
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+
+# Python, test, coverage, & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDE, OS, temporary & accidental empty/misc folders
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+New folder/
+
+# Large datasets, model checkpoints, archives, & local runtime SQLite DBs
+dataset/*.csv
+dataset/processed/
+models/*
+!models/.gitkeep
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+results/*.db
+results/*.db-journal
+results/*.sqlite*
+results/test_predictions.csv
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar

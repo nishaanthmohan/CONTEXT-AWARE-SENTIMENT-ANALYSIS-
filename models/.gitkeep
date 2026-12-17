@@ -1,0 +1,1 @@
+# Keeps the models directory present for Docker builds when weights are loaded via SENTIMENT_MODEL_SOURCE.
