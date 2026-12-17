@@ -285,7 +285,7 @@ python run_https.py
    ```
 4. Select **YouTube Live API** in the dashboard sidebar, enter an active live stream URL or 11-character Video ID, and click **Start Stream**.
 
----
+------
 
 ## 16. Limitations and Future Enhancements
 
